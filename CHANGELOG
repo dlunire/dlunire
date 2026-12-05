@@ -10,6 +10,12 @@ formato [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/).
 
 ---
 
+## [v2.0.1] - 2026-12-05
+
+Actualización de seguridad de dependencias
+
+---
+
 ## [v2.0.0] - 2026-11-13
 
 **Breaking release.** Reestructuración de la página de bienvenida, actualización
