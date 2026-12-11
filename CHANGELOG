@@ -10,6 +10,15 @@ formato [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/).
 
 ---
 
+## [v2.0.2] - 2026-12-11
+
+### Changed / Cambiado
+
+- **DLRoute:** actualizado de `v2.0.3` a `v2.0.4`.
+- **Dependencias transitivas:** actualizaciones de `league/commonmark` (`2.10.11` → `2.10.12`), `masterminds/html5` (`2.12.0` → `2.13.0`), `phpmailer/phpmailer` (`v7.4.1` → `v7.5.0`) y `phpunit/phpunit` (`12.5.47` → `12.5.48`).
+
+---
+
 ## [v2.0.1] - 2026-12-05
 
 Actualización de seguridad de dependencias
